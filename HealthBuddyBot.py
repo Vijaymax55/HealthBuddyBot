@@ -1,5 +1,4 @@
 # Importing essential libraries
-import pyttsx3
 from sklearn import preprocessing
 from sklearn.tree import DecisionTreeClassifier, _tree
 import pandas as pd
@@ -59,6 +58,7 @@ features = cols
 
 # Function to read text using pyttsx3
 def readn(nstr):
+    import pyttsx3  # optional: only needed for spoken output
     engine = pyttsx3.init()
     engine.setProperty('voice', "english+f5")
     engine.setProperty('rate', 130)
@@ -93,7 +93,7 @@ def getDescription():
 # Function to load severity information from CSV
 def getSeverityDict():
     global severityDictionary
-    with open('MasterData/symptom_severity.csv') as csv_file:
+    with open('MasterData/Symptom_severity.csv') as csv_file:
         csv_reader = csv.reader(csv_file, delimiter=',')
         line_count = 0
         try:
