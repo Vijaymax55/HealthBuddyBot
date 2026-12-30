@@ -27,7 +27,7 @@ HealthBuddyBot is your go-to companion for gaining insights into possible health
 
 To start your health exploration with HealthBuddyBot:
 1. Clone the repository to your local machine.
-2. Run `your_main_file.py`.
+2. Run `HealthBuddyBot.py`.
 3. Follow the instructions to input symptoms.
 4. HealthBuddyBot will provide predictions based on the entered symptoms.
 
@@ -41,7 +41,7 @@ To start your health exploration with HealthBuddyBot:
 
 - `Medical_Data`: Contains the training and testing datasets.
 - `MasterData`: Includes CSV files with symptom descriptions, severity levels, and precautions.
-- `your_main_file.py`: The main Python script for running HealthBuddyBot.
+- `HealthBuddyBot.py`: The main Python script for running HealthBuddyBot.
 - `README.md`: The documentation you are currently reading.
 
 ## Contributing
